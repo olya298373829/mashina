@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Сравнение автомобилей</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 20px;
+        }
+        h1 {
+            text-align: center;
+            color: #333;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+            background-color: #fff;
+        }
+        th, td {
+            border: 1px solid #ddd;
+            padding: 12px;
+            text-align: left;
+        }
+        th {
+            background-color: #4CAF50;
+            color: white;
+        }
+        tr:hover {
+            background-color: #f1f1f1;
+        }
+        details {
+            margin: 10px 0;
+        }
+        mark {
+            background-color: yellow;
+            font-weight: bold;
+        }
+        footer {
+            text-align: center;
+            margin-top: 20px;
+            font-size: 0.9em;
+            color: #666;
+        }
+        @media (max-width: 600px) {
+            th, td {
+                font-size: 14px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<h1>Сравнение автомобилей</h1>
+
+<table>
+    
+    <thead>
+        <tr>
+            <th>Модель</th>
+            <th>Цена</th>
+            <th>Двигатель</th>
+            <th>Расход топлива</th>
+            <th>Скорость</th>
+            <th>Экологические сертификаты</th>
+            <th>Гарантия</th>
+            <th>Макс. скорость</th>
+            <th>Тип трансмиссии</th>
+            <th>Количество передач</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+                <details>
+                    <summary>Honda Accord</summary>
+                    <p>Производитель: Honda</p>
+                </details>
+            </td>
+            <td><mark>2500000</mark> руб.</td>
+            <td>2.4L</td>
+            <td>8 л/100 км</td>
+            <td>200 км/ч</td>
+            <td>Да</td>
+            <td>3 года</td>
+            <td>220 км/ч</td>
+            <td>Автоматическая</td>
+            <td>5</td>
+        </tr>
+        <tr>
+            <td>
+                <details>
+                    <summary>Honda Civic</summary>
+                    <p>Производитель: Honda</p>
+                </details>
+            </td>
+            <td><mark>1800000</mark> руб.</td>
+            <td>1.5L</td>
+            <td>6 л/100 км</td>
+            <td>190 км/ч</td>
+            <td>Да</td>
+            <td>3 года</td>
+            <td>210 км/ч</td>
+            <td>Механическая</td>
+            <td>6</td>
+        </tr>
+        <tr>
+            <td>
+                <details>
+                    <summary>Honda CR-V</summary>
+                    <p>Производитель: Honda</p>
+                </details>
+            </td>
+            <td><mark>3000000</mark> руб.</td>
+            <td>2.0L</td>
+            <td>9 л/100 км</td>
+            <td>180 км/ч</td>
+            <td>Да</td>
+            <td>3 года</td>
+            <td>200 км/ч</td>
+            <td>Вариатор</td>
+            <td>7</td>
+        </tr>
+    </tbody>
+    <tfoot>
+        <tr>
+            <td colspan="10">Сравнение включает разные модели Honda с различными характеристиками.</td>
+        </tr>
+    </tfoot>
+</table>
+<div class="gallery">
+    <img src="https://auto-obzory.ru/wp-content/uploads/2016/01/prodazhi-KHonda-Akkord.jpg" width=400 hight=100" alt="Honda Accord">
+    <img src="https://tse4.mm.bing.net/th/id/OIP.RaaDpFltuw8x2xuOzJMHvgHaEo?pid=Api&P=0&h=220"width=400 hight=100"alt="Honda Civic">
+    <img src="https://tse2.mm.bing.net/th/id/OIP.hZOcuDG8kt6D-0bCDI2z0QHaE8?pid=Api&P=0&h=220"width=400 hight=100" alt="Honda CR-V">
+</div>
+</body>
+</html>
